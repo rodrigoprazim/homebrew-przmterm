@@ -9,7 +9,6 @@ cask "przmterm" do
 
   # PrzmTerm updates itself (Help › Check for Updates).
   auto_updates true
-  depends_on macos: ">= :catalina"
 
   app "PrzmTerm.app"
   binary "#{appdir}/PrzmTerm.app/Contents/MacOS/przm"
