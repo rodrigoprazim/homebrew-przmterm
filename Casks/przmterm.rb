@@ -1,11 +1,18 @@
+# Written by scripts/homebrew-cask.sh in rodrigoprazim/przmterm after each
+# release: changes made here are replaced by the next one.
 cask "przmterm" do
-  version "1.0.0-rc.24"
-  sha256 "ec45da2b36a66e3e737fe4706bb95691f188b900be9c49efe54512a524d1d5dd"
+  version "1.0.0"
+  sha256 "443739dd1dcbf98a2c622ee5139edf24e1533607cc5beda791e82120ba32685c"
 
   url "https://github.com/rodrigoprazim/przmterm/releases/download/v#{version}/przmterm-#{version}-macos-universal.dmg"
   name "PrzmTerm"
   desc "Terminal client for SSH, Telnet and serial sessions"
   homepage "https://github.com/rodrigoprazim/przmterm"
+
+  livecheck do
+    url :url
+    strategy :github_releases
+  end
 
   # PrzmTerm updates itself (Help › Check for Updates).
   auto_updates true
