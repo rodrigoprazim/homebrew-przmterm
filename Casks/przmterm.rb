@@ -1,8 +1,8 @@
 # Written by scripts/homebrew-cask.sh in rodrigoprazim/przmterm after each
 # release: changes made here are replaced by the next one.
 cask "przmterm" do
-  version "1.0.0"
-  sha256 "443739dd1dcbf98a2c622ee5139edf24e1533607cc5beda791e82120ba32685c"
+  version "1.0.1"
+  sha256 "d23bd033c706abfb18f8d8bf61b4161d7d013f157950a1283fabfc45dc44e673"
 
   url "https://github.com/rodrigoprazim/przmterm/releases/download/v#{version}/przmterm-#{version}-macos-universal.dmg"
   name "PrzmTerm"
